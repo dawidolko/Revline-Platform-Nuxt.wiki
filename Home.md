@@ -1,5 +1,7 @@
 # Revline
 
+![Revline: a picture of the project above a band with its logo, its name and revline.dawidolko.pl](https://raw.githubusercontent.com/wiki/dawidolko/Revline-Platform-Nuxt/images/banner.jpg)
+
 Revline gathers motoring headlines from many publishers into one feed and lets you keep only the makes you care about. Next to the news it shows official safety recalls from the EU Safety Gate and NHTSA, matched to the cars in a garage that lives only in your browser. It shows the headline, a short lead where the publisher allows it, and the link: articles are always read at the publisher.
 
 The site is generated statically with Nuxt 4 and served by GitHub Pages. A scheduled GitHub Actions workflow refreshes JSON snapshots in `data/` and redeploys when they change. Polish is at `/`, English at `/en/`.
@@ -16,9 +18,15 @@ The site is generated statically with Nuxt 4 and served by GitHub Pages. A sched
 - Every screen names its sources and the update time; stale data is labelled.
 - WCAG 2.2 AA target in both themes, checked with axe; no tracking.
 
+![Revline home page, light theme](https://raw.githubusercontent.com/dawidolko/Revline-Platform-Nuxt/main/docs/screenshots/home-light.webp)
+
+![Garage, light](https://raw.githubusercontent.com/dawidolko/Revline-Platform-Nuxt/main/docs/screenshots/garage-light.webp)
+
 ## Data sources
 
 Publisher RSS/Atom feeds (listed in [shared/sources.ts](https://github.com/dawidolko/Revline-Platform-Nuxt/blob/main/shared/sources.ts)), EU Safety Gate weekly reports, and the NHTSA recalls flat file. None needs a key. Terms: [.docs/data-sources.md](https://github.com/dawidolko/Revline-Platform-Nuxt/blob/main/.docs/data-sources.md).
+
+![Recalls list](https://raw.githubusercontent.com/dawidolko/Revline-Platform-Nuxt/main/docs/screenshots/recalls-light.webp)
 
 ## Tech stack
 

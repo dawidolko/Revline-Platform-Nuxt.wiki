@@ -44,6 +44,8 @@ flowchart LR
   P --> G[Browser garage in localStorage]
 ```
 
+![BMW page](https://raw.githubusercontent.com/dawidolko/Revline-Platform-Nuxt/main/docs/screenshots/make-light.webp)
+
 ## Job details
 
 - **news.ts** reads each feed in turn with a pause, keeps headline, link, date and (only where allowed) a lead of at most 200 characters, tags makes and topics, and keeps items for 14 days. It fails only when every feed fails.
